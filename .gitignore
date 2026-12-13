@@ -10,6 +10,12 @@ dist/
 /.agents/skills/beautiful-prose/README.md
 /.agents/skills/beautiful-prose/SKILL.md
 /.agents/skills/beautiful-prose/apm.yml
+/.agents/skills/code-adjacent-architecture/.gitignore
+/.agents/skills/code-adjacent-architecture/SKILL.md
+/.agents/skills/code-adjacent-architecture/apm.yml
+/.agents/skills/code-adjacent-architecture/references/extensions.md
+/.agents/skills/code-adjacent-architecture/references/madr.md
+/.agents/skills/code-adjacent-architecture/references/registers.md
 /.agents/skills/coder-guidance/SKILL.md
 /.agents/skills/hybridflow/.gitignore
 /.agents/skills/hybridflow/SKILL.md
@@ -30,11 +36,6 @@ dist/
 /.agents/skills/hybridflow/references/reuse/templates.md
 /.agents/skills/hybridflow/references/reuse/workflows.md
 /.agents/skills/hybridflow/references/structured-data.md
-/.agents/skills/kiao-adr/.gitignore
-/.agents/skills/kiao-adr/SKILL.md
-/.agents/skills/kiao-adr/apm.yml
-/.agents/skills/kiao-adr/references/extensions.md
-/.agents/skills/kiao-adr/references/madr.md
 /.agents/skills/kiao-agentic-resources/.gitignore
 /.agents/skills/kiao-agentic-resources/SKILL.md
 /.agents/skills/kiao-agentic-resources/apm.yml
@@ -317,6 +318,7 @@ dist/
 /.agents/skills/template-lang/SKILL.md
 /.agents/skills/template-lang/apm.yml
 /.agents/skills/template-lang/kiao.lock.json
+/.agents/skills/user-facing-problems/SKILL.md
 /.claude/skills/archdia/.gitignore
 /.claude/skills/archdia/SKILL.md
 /.claude/skills/archdia/apm.yml
@@ -324,6 +326,12 @@ dist/
 /.claude/skills/beautiful-prose/README.md
 /.claude/skills/beautiful-prose/SKILL.md
 /.claude/skills/beautiful-prose/apm.yml
+/.claude/skills/code-adjacent-architecture/.gitignore
+/.claude/skills/code-adjacent-architecture/SKILL.md
+/.claude/skills/code-adjacent-architecture/apm.yml
+/.claude/skills/code-adjacent-architecture/references/extensions.md
+/.claude/skills/code-adjacent-architecture/references/madr.md
+/.claude/skills/code-adjacent-architecture/references/registers.md
 /.claude/skills/coder-guidance/SKILL.md
 /.claude/skills/hybridflow/.gitignore
 /.claude/skills/hybridflow/SKILL.md
@@ -344,11 +352,6 @@ dist/
 /.claude/skills/hybridflow/references/reuse/templates.md
 /.claude/skills/hybridflow/references/reuse/workflows.md
 /.claude/skills/hybridflow/references/structured-data.md
-/.claude/skills/kiao-adr/.gitignore
-/.claude/skills/kiao-adr/SKILL.md
-/.claude/skills/kiao-adr/apm.yml
-/.claude/skills/kiao-adr/references/extensions.md
-/.claude/skills/kiao-adr/references/madr.md
 /.claude/skills/kiao-agentic-resources/.gitignore
 /.claude/skills/kiao-agentic-resources/SKILL.md
 /.claude/skills/kiao-agentic-resources/apm.yml
@@ -631,4 +634,5 @@ dist/
 /.claude/skills/template-lang/SKILL.md
 /.claude/skills/template-lang/apm.yml
 /.claude/skills/template-lang/kiao.lock.json
+/.claude/skills/user-facing-problems/SKILL.md
 # End Kiao APM skill projection paths
