@@ -1,5 +1,5 @@
 name: agent-equiped-developer
-version: 1.0.0
+version: 1.0.1
 description: Develops software and maintains repository documentation with KIAO service integrations.
 targets:
     - codex
@@ -8,21 +8,21 @@ dependencies:
     apm:
         - git: https://github.com/kiao-lp/agent-developer.git
           ref: v1.0.0
-        - alias: courtier-jira
+        - alias: managed-jira
           git: https://github.com/kiao-lp/integration-jira.git
-          ref: v0.2.0
-        - alias: courtier-confluence
-          git: https://github.com/kiao-lp/integration-confluence.git
-          ref: v0.2.0
-        - alias: courtier-xray
-          git: https://github.com/kiao-lp/integration-xray.git
           ref: v0.3.0
-        - alias: courtier-asana
+        - alias: managed-confluence
+          git: https://github.com/kiao-lp/integration-confluence.git
+          ref: v0.3.0
+        - alias: managed-xray
+          git: https://github.com/kiao-lp/integration-xray.git
+          ref: v0.4.0
+        - alias: managed-asana
           git: https://github.com/kiao-lp/integration-asana.git
-          ref: v0.1.0
-        - alias: courtier-sharepoint
+          ref: v0.2.0
+        - alias: managed-sharepoint
           git: https://github.com/kiao-lp/integration-sharepoint.git
-          ref: v0.2.0
-        - alias: courtier-bitbucket
+          ref: v0.3.0
+        - alias: managed-bitbucket
           git: https://github.com/kiao-lp/integration-bitbucket.git
-          ref: v0.2.0
+          ref: v0.3.0
