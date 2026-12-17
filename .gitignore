@@ -50,6 +50,7 @@ dist/
 /.agents/skills/kiao-hybridflow-development/apm.yml
 /.agents/skills/kiao-hybridflow-development/references/chain-runs.md
 /.agents/skills/kiao-hybridflow-development/references/concepts.md
+/.agents/skills/kiao-hybridflow-development/references/conversation-forms.md
 /.agents/skills/kiao-hybridflow-development/references/conversation-model.md
 /.agents/skills/kiao-hybridflow-development/references/conversations.md
 /.agents/skills/kiao-hybridflow-development/references/harnesses.md
@@ -366,6 +367,7 @@ dist/
 /.claude/skills/kiao-hybridflow-development/apm.yml
 /.claude/skills/kiao-hybridflow-development/references/chain-runs.md
 /.claude/skills/kiao-hybridflow-development/references/concepts.md
+/.claude/skills/kiao-hybridflow-development/references/conversation-forms.md
 /.claude/skills/kiao-hybridflow-development/references/conversation-model.md
 /.claude/skills/kiao-hybridflow-development/references/conversations.md
 /.claude/skills/kiao-hybridflow-development/references/harnesses.md
